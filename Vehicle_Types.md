@@ -81,11 +81,13 @@ Example:
     </armour>
 ```
 **passengers**
+
 value: `Integer`
 
 Defines how many passengers the vehicle can carry.
 
 **aggressiveness**
+
 value: `Integer`
 
 Unknown, perhaps how aggressive this vehicle acts. AI dependent? 
