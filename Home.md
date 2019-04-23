@@ -2,6 +2,10 @@ Welcome to the OpenApoc wiki!
 
 **Data files**
 
+Information of .xml files that OpenApoc uses either internally or in mods.
+
+[vehicle_types.xml](https://github.com/JohnSmith25/OpenApoc/wiki/Vehicle_Types)
+
 **Mods and Maps**
 
 **Tools**
