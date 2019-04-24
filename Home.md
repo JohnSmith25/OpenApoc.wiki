@@ -10,4 +10,6 @@ Information of .xml files that OpenApoc uses either internally or in mods.
 
 **Mods and Maps**
 
+[Modding guide - basics](https://github.com/JohnSmith25/OpenApoc/wiki/Modding-guide---basics)
+
 **Tools**
