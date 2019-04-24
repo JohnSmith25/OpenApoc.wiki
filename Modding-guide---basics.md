@@ -177,7 +177,7 @@ As you can see there is quite a few variables to look for but if you limit yours
 ### Getting the mod to load
 Now we will need to get a bit dirtier there is 2 path for this, one is editing the source code and the second is calling a lua command in any case we would need to zip up the mod first which should be called `yourmod.common` 
 
-1. (A, lua) create a new file called `mod_loader.lua` inside `/data/scripts` and open it up then write to it `OpenApoc.GameState.loadGame('data/yourmod_common')
+1. (A, lua) create a new file called `mod_loader.lua` inside `/data/scripts` and open it up then write to it `OpenApoc.GameState.loadGame('data/yourmod_common')`
 1. Once its saved the mod should theoretically load but I haven't tested this method myself yet.
 #
 1.  (B, editing source code) go to `game/ui/general` and there is a file called difficultymenu.cpp
